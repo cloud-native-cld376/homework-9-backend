@@ -1,0 +1,22 @@
+<h1>Oil Price Dashboard</h1>
+<p>Market: {{market}} | Last updated: {{last_updated}} | Currency: {{currency}}</p>
+
+<table>
+  <tr>
+    <th>Symbol</th>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Change</th>
+  </tr>
+  {{#each data}}
+  <tr>
+    <td>{{this.symbol}}</td>
+    <td>{{this.name}}</td>
+    <td>${{this.price}}</td>
+    <td class="{{this.changeClass}}">{{this.changeDisplay}}</td>
+  </tr>
+  {{/each}}
+</table>
+
+<br>
+<a href="/logout">Logout</a>
